@@ -1,0 +1,36 @@
+{
+  "bot_token": "PASTE_YOUR_TELEGRAM_BOT_TOKEN_HERE",
+  "admin_user_id": 123456789,
+  "data_file": "thor_data.json",
+  "settings": {
+    "thordata_base": "https://api.thordata.com",
+    "proxy_gateway": "pr.thordata.net:9999",
+    "proxy_scheme": "http",
+    "use_proxy": true,
+    "request_timeout": 30,
+    "otp_timeout": 120,
+    "otp_interval": 5,
+    "first_name": "User",
+    "last_name": "Thor",
+    "invitation_code": "",
+    "claim_cost_points": 1,
+    "points_per_referral": 1,
+    "email_api": {
+      "base_url": "https://your-email-api.example.com",
+      "api_key": "PASTE_YOUR_EMAIL_API_KEY_HERE",
+      "new_email_endpoint": "/email/new",
+      "otp_endpoint": "/email/otp",
+      "messages_endpoint": "/api/messages",
+      "timeout": 20
+    },
+    "solver": {
+      "mode": "frontdoor",
+      "frontdoor_base_url": "https://your-solver.example.com",
+      "frontdoor_api_key": "PASTE_YOUR_SOLVER_API_KEY_HERE",
+      "arkose_base_url": "https://your-arkose-solver.example.com",
+      "arkose_api_key": "PASTE_YOUR_ARKOSE_API_KEY_HERE",
+      "surl": "",
+      "public_key": ""
+    }
+  }
+}
