@@ -1,0 +1,8 @@
+# secrets / live data — never commit
+config.json
+thor_data.json
+*.log
+*.pid
+__pycache__/
+*.pyc
+.env
